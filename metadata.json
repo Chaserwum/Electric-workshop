@@ -1,0 +1,6 @@
+{
+  "name": "電學工坊 — 建構式電路實驗遊戲",
+  "description": "互動式物理電路教學遊戲，透過拼湊電池、燈泡、電阻、開關與保險絲探索串聯、並聯、歐姆定律與短路防護，內建即時錯誤診斷、分數統計與建構主義物理學習資料庫，支援手機與電腦雙端遊玩。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
